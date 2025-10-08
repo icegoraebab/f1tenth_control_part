@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>f1mini_sim</name>
+  <version>0.0.1</version>
+  <description>RViz Publish Point로 만든 Path를 Pure Pursuit로 추종하는 미니 시뮬</description>
+  <maintainer email="you@example.com">you</maintainer>
+  <license>MIT</license>
+
+  <!-- 파이썬 패키지는 ament_python -->
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>tf_transformations</exec_depend>
+</package>

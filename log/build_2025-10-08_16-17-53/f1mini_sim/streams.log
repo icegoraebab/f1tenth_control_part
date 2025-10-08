@@ -1,0 +1,4 @@
+[0.011s] Invoking command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim': /usr/bin/cmake /home/hyeonwoo/f1mini_ws/src/f1mini_sim -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/hyeonwoo/f1mini_ws/install/f1mini_sim
+[0.048s] [0mCMake Error: The source directory "/home/hyeonwoo/f1mini_ws/src/f1mini_sim" does not appear to contain CMakeLists.txt.
+[0.048s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.052s] Invoked command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim' returned '1': /usr/bin/cmake /home/hyeonwoo/f1mini_ws/src/f1mini_sim -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/hyeonwoo/f1mini_ws/install/f1mini_sim

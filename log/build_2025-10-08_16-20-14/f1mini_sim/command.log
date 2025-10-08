@@ -1,0 +1,6 @@
+Invoking command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim': /usr/bin/cmake /home/hyeonwoo/f1mini_ws/src/f1mini_sim -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/hyeonwoo/f1mini_ws/install/f1mini_sim
+Invoked command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim' returned '0': /usr/bin/cmake /home/hyeonwoo/f1mini_ws/src/f1mini_sim -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/hyeonwoo/f1mini_ws/install/f1mini_sim
+Invoking command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim': /usr/bin/cmake --build /home/hyeonwoo/f1mini_ws/build/f1mini_sim -- -j8 -l8
+Invoked command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim' returned '0': /usr/bin/cmake --build /home/hyeonwoo/f1mini_ws/build/f1mini_sim -- -j8 -l8
+Invoking command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim': /usr/bin/cmake --install /home/hyeonwoo/f1mini_ws/build/f1mini_sim
+Invoked command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim' returned '0': /usr/bin/cmake --install /home/hyeonwoo/f1mini_ws/build/f1mini_sim

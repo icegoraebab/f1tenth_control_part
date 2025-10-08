@@ -1,0 +1,83 @@
+[0.011s] Invoking command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim': /usr/bin/cmake /home/hyeonwoo/f1mini_ws/src/f1mini_sim -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/hyeonwoo/f1mini_ws/install/f1mini_sim
+[0.163s] -- The C compiler identification is GNU 11.4.0
+[0.270s] -- The CXX compiler identification is GNU 11.4.0
+[0.279s] -- Detecting C compiler ABI info
+[0.345s] -- Detecting C compiler ABI info - done
+[0.350s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.351s] -- Detecting C compile features
+[0.351s] -- Detecting C compile features - done
+[0.355s] -- Detecting CXX compiler ABI info
+[0.421s] -- Detecting CXX compiler ABI info - done
+[0.427s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.427s] -- Detecting CXX compile features
+[0.428s] -- Detecting CXX compile features - done
+[0.432s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.548s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.752s] -- Configuring done
+[0.755s] -- Generating done
+[0.755s] [33mCMake Warning:
+[0.755s]   Manually-specified variables were not used by the project:
+[0.755s] 
+[0.755s]     CATKIN_INSTALL_INTO_PREFIX_ROOT
+[0.755s]     CATKIN_SYMLINK_INSTALL
+[0.756s] 
+[0.756s] [0m
+[0.756s] -- Build files have been written to: /home/hyeonwoo/f1mini_ws/build/f1mini_sim
+[0.760s] Invoked command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim' returned '0': /usr/bin/cmake /home/hyeonwoo/f1mini_ws/src/f1mini_sim -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/hyeonwoo/f1mini_ws/install/f1mini_sim
+[0.761s] Invoking command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim': /usr/bin/cmake --build /home/hyeonwoo/f1mini_ws/build/f1mini_sim -- -j8 -l8
+[0.808s] Built target ament_cmake_python_copy_f1mini_sim_setup
+[0.809s] Built target ament_cmake_python_copy_f1mini_sim
+[1.017s] running egg_info
+[1.018s] creating f1mini_sim.egg-info
+[1.018s] writing f1mini_sim.egg-info/PKG-INFO
+[1.018s] writing dependency_links to f1mini_sim.egg-info/dependency_links.txt
+[1.019s] writing top-level names to f1mini_sim.egg-info/top_level.txt
+[1.019s] writing manifest file 'f1mini_sim.egg-info/SOURCES.txt'
+[1.022s] reading manifest file 'f1mini_sim.egg-info/SOURCES.txt'
+[1.023s] writing manifest file 'f1mini_sim.egg-info/SOURCES.txt'
+[1.048s] Built target ament_cmake_python_build_f1mini_sim_egg
+[1.057s] Invoked command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim' returned '0': /usr/bin/cmake --build /home/hyeonwoo/f1mini_ws/build/f1mini_sim -- -j8 -l8
+[1.065s] Invoking command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim': /usr/bin/cmake --install /home/hyeonwoo/f1mini_ws/build/f1mini_sim
+[1.073s] -- Install configuration: ""
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/environment/pythonpath.sh
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/environment/pythonpath.dsv
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim-0.0.1-py3.10.egg-info
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim-0.0.1-py3.10.egg-info/SOURCES.txt
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim-0.0.1-py3.10.egg-info/dependency_links.txt
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim-0.0.1-py3.10.egg-info/PKG-INFO
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim-0.0.1-py3.10.egg-info/top_level.txt
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim/waypoint_collector.py
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim/pure_pursuit_node.py
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim/__init__.py
+[1.073s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim/kinematic_acker_sim.py
+[1.102s] Listing '/home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim'...
+[1.102s] Compiling '/home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim/__init__.py'...
+[1.102s] Compiling '/home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim/kinematic_acker_sim.py'...
+[1.102s] Compiling '/home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim/pure_pursuit_node.py'...
+[1.102s] Compiling '/home/hyeonwoo/f1mini_ws/install/f1mini_sim/local/lib/python3.10/dist-packages/f1mini_sim/waypoint_collector.py'...
+[1.107s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/lib/f1mini_sim/waypoint_collector.py
+[1.107s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/lib/f1mini_sim/kinematic_acker_sim.py
+[1.107s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/lib/f1mini_sim/pure_pursuit_node.py
+[1.107s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/launch
+[1.107s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/launch/sim_minimal.launch.py
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/params
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/params/pure_pursuit.yaml
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/resource
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/resource/f1mini_sim
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/ament_index/resource_index/package_run_dependencies/f1mini_sim
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/ament_index/resource_index/parent_prefix_path/f1mini_sim
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/environment/ament_prefix_path.sh
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/environment/ament_prefix_path.dsv
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/environment/path.sh
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/environment/path.dsv
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/local_setup.bash
+[1.108s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/local_setup.sh
+[1.109s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/local_setup.zsh
+[1.109s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/local_setup.dsv
+[1.109s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/package.dsv
+[1.109s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/ament_index/resource_index/packages/f1mini_sim
+[1.109s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/cmake/f1mini_simConfig.cmake
+[1.109s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/cmake/f1mini_simConfig-version.cmake
+[1.109s] -- Installing: /home/hyeonwoo/f1mini_ws/install/f1mini_sim/share/f1mini_sim/package.xml
+[1.110s] Invoked command in '/home/hyeonwoo/f1mini_ws/build/f1mini_sim' returned '0': /usr/bin/cmake --install /home/hyeonwoo/f1mini_ws/build/f1mini_sim

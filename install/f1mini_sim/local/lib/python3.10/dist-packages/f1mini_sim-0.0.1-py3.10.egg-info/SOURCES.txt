@@ -1,0 +1,10 @@
+setup.cfg
+setup.py
+f1mini_sim/__init__.py
+f1mini_sim/kinematic_acker_sim.py
+f1mini_sim/pure_pursuit_node.py
+f1mini_sim/waypoint_collector.py
+f1mini_sim.egg-info/PKG-INFO
+f1mini_sim.egg-info/SOURCES.txt
+f1mini_sim.egg-info/dependency_links.txt
+f1mini_sim.egg-info/top_level.txt

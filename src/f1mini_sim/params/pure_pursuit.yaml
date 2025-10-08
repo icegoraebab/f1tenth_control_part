@@ -1,0 +1,18 @@
+pure_pursuit_node:
+  ros__parameters:
+    lookahead: 1.2
+    v_max: 3.0
+    a_max: 3.0
+    curv_slowdown: 2.5
+    rate_hz: 50.0
+
+kinematic_acker_sim:
+  ros__parameters:
+    wheelbase: 0.33
+    rate_hz: 100.0
+    v_limit: 5.0
+    omega_limit: 3.0
+
+waypoint_collector:
+  ros__parameters:
+    frame_id: "map"
